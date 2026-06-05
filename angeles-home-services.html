@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Angeles Home Services | Premium Furniture Assembly & TV Mounting in Westchester & NYC.</title>
+<meta name="description" content="Angeles Home Services provides premium furniture assembly, TV mounting, and specialist home services. Serving Westchester, Yonkers, and NYC with precision and craftsmanship.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --teal:       #2a9d8f;
+  --teal-light: #4cc9bd;
+  --teal-pale:  #e8f7f5;
+  --steel:      #4a6fa5;
+  --steel-dark: #2c4a7a;
+  --sky:        #d6eaf8;
+  --white:      #fafcfc;
+  --fog:        #f0f5f5;
+  --text:       #1a2e2c;
+  --muted:      #526d6b;
+  --line:       rgba(42,157,143,0.15);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--white);
+  color: var(--text);
+  overflow-x: hidden;
+  line-height: 1.5;
+}
+
+/* ─── HERO ─── */
+.hero {
+  min-height: 100svh;
+  background: var(--steel-dark);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 28px 56px;
+  overflow: hidden;
+}
+
+.hero-rings {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hero-rings::before,
+.hero-rings::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(76,201,189,0.12);
+}
+.hero-rings::before {
+  width: 600px; height: 600px;
+  top: -180px; right: -160px;
+}
+.hero-rings::after {
+  width: 380px; height: 380px;
+  top: -80px; right: -60px;
+  border-color: rgba(76,201,189,0.08);
+}
+
+.ring-extra {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(76,201,189,0.07);
+  pointer-events: none;
+}
+.ring-extra.r1 { width: 220px; height: 220px; top: 40px; right: 40px; }
+.ring-extra.r2 { width: 900px; height: 900px; top: -320px; right: -280px; }
+
+.hero-glow {
+  position: absolute;
+  bottom: 0; left: -10%;
+  width: 120%; height: 55%;
+  background: radial-gradient(ellipse at 40% 100%, rgba(42,157,143,0.22) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-nav {
+  position: absolute;
+  top: 32px; left: 28px; right: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-initials {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--teal-light);
+  letter-spacing: 0.12em;
+}
+
+.hero-nav-tag {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(214,234,248,0.6);
+  font-weight: 500;
+}
+
+.hero-emblem {
+  position: absolute;
+  top: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  opacity: 0.35;
+}
+.emblem-circle {
+  width: 44px; height: 44px;
+  border: 1px solid var(--teal-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.hero-kicker {
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--teal-light);
+  font-weight: 500;
+  margin-bottom: 18px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hero-kicker::before {
+  content: '';
+  width: 28px; height: 1px;
+  background: var(--teal);
+}
+
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(48px, 12vw, 80px);
+  font-weight: 600;
+  line-height: 1.0;
+  color: var(--white);
+  position: relative;
+  z-index: 1;
+  margin-bottom: 10px;
+  letter-spacing: -0.01em;
+}
+.hero-title em {
+  font-style: italic;
+  color: var(--teal-light);
+  display: block;
+}
+
+.hero-sub {
+  font-size: 15px;
+  color: rgba(214,234,248,0.7);
+  line-height: 1.7;
+  margin-bottom: 36px;
+  position: relative;
+  z-index: 1;
+  max-width: 340px;
+  font-weight: 300;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.btn-primary {
+  flex: 1;
+  background: var(--teal);
+  color: #fff;
+  border: none;
+  padding: 17px 24px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.2s, transform 0.15s;
+}
+.btn-primary:hover, .btn-primary:focus { background: var(--teal-light); outline: none; }
+.btn-primary:active { transform: scale(0.98); }
+
+.btn-ghost {
+  background: transparent;
+  color: rgba(214,234,248,0.8);
+  border: 1px solid rgba(214,234,248,0.3);
+  padding: 17px 20px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+.btn-ghost:hover, .btn-ghost:focus { border-color: var(--teal-light); color: var(--teal-light); outline: none; }
+
+/* ─── TRUST STRIP ─── */
+.trust-strip {
+  background: var(--teal);
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.trust-item {
+  padding: 22px 12px;
+  text-align: center;
+  border-right: 1px solid rgba(255,255,255,0.12);
+}
+.trust-item:last-child { border-right: none; }
+.trust-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1;
+}
+.trust-label {
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.85);
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+/* ─── IDENTITY SECTION ─── */
+.identity {
+  background: var(--fog);
+  padding: 72px 28px 56px;
+  position: relative;
+  overflow: hidden;
+}
+.identity::before {
+  content: '✦';
+  position: absolute;
+  top: 32px; right: 24px;
+  font-size: 80px;
+  color: var(--teal);
+  opacity: 0.06;
+  line-height: 1;
+}
+
+.section-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--teal);
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-eyebrow::before {
+  content: '';
+  width: 20px; height: 1px;
+  background: var(--teal);
+}
+
+.identity-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(34px, 9vw, 52px);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+.identity-title em {
+  font-style: italic;
+  color: var(--teal);
+}
+
+.identity-body {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.8;
+  font-weight: 400;
+  max-width: 480px;
+}
+
+.qualities {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.quality-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.quality-row:first-child { border-top: 1px solid var(--line); }
+.quality-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--teal);
+  flex-shrink: 0;
+}
+.quality-text {
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.quality-sub {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+/* ─── SERVICES ─── */
+.services {
+  background: var(--white);
+  padding: 64px 28px 48px;
+}
+
+.services-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.svc-card {
+  background: var(--fog);
+  padding: 28px 20px 24px;
+  cursor: pointer;
+  transition: all 0.25s;
+  border: 2px solid transparent;
+  position: relative;
+  user-select: none;
+  text-align: left;
+  font-family: inherit;
+  width: 100%;
+}
+.svc-card:hover, .svc-card:focus {
+  background: var(--steel-dark);
+  border-color: var(--teal);
+  outline: none;
+}
+.svc-card.active {
+  background: var(--steel-dark);
+  border-color: var(--teal);
+}
+
+.svc-icon {
+  font-size: 26px;
+  margin-bottom: 14px;
+  display: block;
+  transition: transform 0.2s;
+}
+.svc-card:hover .svc-icon, .svc-card:focus .svc-icon { transform: scale(1.1); }
+
+.svc-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: 0.03em;
+  transition: color 0.25s;
+  margin-bottom: 4px;
+}
+.svc-desc {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.5;
+  font-weight: 400;
+  transition: color 0.25s;
+}
+.svc-card:hover .svc-name, .svc-card.active .svc-name, .svc-card:focus .svc-name { color: #fff; }
+.svc-card:hover .svc-desc, .svc-card.active .svc-desc, .svc-card:focus .svc-desc { color: rgba(214,234,248,0.6); }
+
+.svc-check {
+  position: absolute;
+  top: 12px; right: 12px;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #fff;
+  font-size: 9px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+.svc-card.active .svc-check { display: flex; }
+
+/* ─── MARQUEE ─── */
+.marquee-wrap {
+  background: var(--steel-dark);
+  overflow: hidden;
+  padding: 16px 0;
+}
+.marquee-track {
+  display: flex;
+  white-space: nowrap;
+  animation: scroll 25s linear infinite;
+}
+.marquee-item {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(76,201,189,0.8);
+  padding: 0 28px;
+  flex-shrink: 0;
+  font-weight: 500;
+}
+.marquee-sep { color: rgba(76,201,189,0.3); }
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ─── BOOKING ─── */
+.booking {
+  background: var(--fog);
+  padding: 72px 28px 80px;
+}
+
+.booking-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px, 10vw, 56px);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+.booking-title em {
+  font-style: italic;
+  color: var(--teal);
+}
+.booking-sub {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 40px;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.form-group { margin-bottom: 18px; }
+.form-label {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 7px;
+  font-weight: 600;
+}
+.form-input {
+  width: 100%;
+  background: #fff;
+  border: 1px solid rgba(42,157,143,0.3);
+  color: var(--text);
+  padding: 14px 16px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+  border-radius: 0;
+  -webkit-appearance: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.form-input:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(42,157,143,0.08);
+}
+.form-input::placeholder { color: rgba(82,109,107,0.4); }
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.btn-submit {
+  width: 100%;
+  background: var(--teal);
+  color: #fff;
+  border: none;
+  padding: 20px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 28px;
+  transition: background 0.2s, transform 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.btn-submit:hover, .btn-submit:focus { background: #238a7d; outline: none; }
+.btn-submit:active { transform: scale(0.985); }
+.btn-submit:disabled { background: var(--muted); cursor: not-allowed; opacity: 0.7; }
+
+.form-error {
+  color: #c0392b;
+  font-size: 12px;
+  margin-top: 16px;
+  text-align: center;
+  display: none;
+  font-weight: 500;
+}
+
+/* ─── PROMISE STRIP ─── */
+.promise {
+  background: var(--steel-dark);
+  padding: 56px 28px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.promise::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 80% at 50% 100%, rgba(42,157,143,0.2) 0%, transparent 70%);
+  pointer-events: none;
+}
+.promise-label {
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--teal-light);
+  font-weight: 500;
+  margin-bottom: 20px;
+  position: relative;
+}
+.promise-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(26px, 7vw, 40px);
+  font-style: italic;
+  color: #fff;
+  line-height: 1.35;
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto 24px;
+  font-weight: 400;
+}
+.promise-quote span { color: var(--teal-light); }
+.promise-attr {
+  font-size: 11px;
+  color: rgba(214,234,248,0.5);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  position: relative;
+}
+
+/* ─── FOOTER ─── */
+.footer {
+  background: #0f1e1c;
+  padding: 36px 28px 40px;
+}
+.footer-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.footer-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--teal-light);
+  letter-spacing: 0.1em;
+}
+.footer-tagline {
+  font-size: 11px;
+  color: rgba(214,234,248,0.4);
+  margin-top: 4px;
+  letter-spacing: 0.05em;
+}
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+.footer-link {
+  font-size: 11px;
+  color: rgba(76,201,189,0.8);
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s;
+}
+.footer-link:hover, .footer-link:focus { color: var(--teal-light); outline: none; }
+.footer-copy {
+  font-size: 10px;
+  color: rgba(214,234,248,0.2);
+  letter-spacing: 0.05em;
+  border-top: 1px solid rgba(255,255,255,0.04);
+  padding-top: 20px;
+}
+
+/* ─── SUCCESS OVERLAY ─── */
+.success-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--steel-dark);
+  z-index: 200;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 32px;
+  text-align: center;
+}
+.success-overlay.show { display: flex; }
+.success-dove {
+  font-size: 56px;
+  margin-bottom: 28px;
+}
+.success-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+.success-title em { font-style: italic; color: var(--teal-light); }
+.success-body {
+  font-size: 14px;
+  color: rgba(214,234,248,0.6);
+  line-height: 1.8;
+  max-width: 320px;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+@media (max-width: 360px) {
+  .form-row { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr; }
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards;
+}
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+.d1 { animation-delay: 0.1s; }
+.d2 { animation-delay: 0.25s; }
+.d3 { animation-delay: 0.4s; }
+.d4 { animation-delay: 0.55s; }
+
+:focus-visible {
+  outline: 2px solid var(--teal-light);
+  outline-offset: 4px;
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-rings" aria-hidden="true"></div>
+  <div class="ring-extra r1" aria-hidden="true"></div>
+  <div class="ring-extra r2" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <nav class="hero-nav">
+    <div class="hero-initials">AHS</div>
+    <div class="hero-nav-tag">Westchester & NYC</div>
+  </nav>
+
+  <div class="hero-emblem" aria-hidden="true">
+    <div class="emblem-circle">🕊️</div>
+  </div>
+
+  <p class="hero-kicker fade-up d1">Premium Craftsmanship</p>
+  <h1 class="hero-title fade-up d2">
+    Furniture Assembly &<br>
+    <em>TV Mounting.</em>
+  </h1>
+  <p class="hero-sub fade-up d3">
+    Specialist home services for Westchester and NYC. Premium assembly and mounting done with calm precision.
+  </p>
+  <div class="hero-actions fade-up d4">
+    <a href="#book" class="btn-primary">Book a Visit →</a>
+    <a href="https://www.instagram.com/thatoneagent_" target="_blank" rel="noopener" class="btn-ghost">Our Work ↗</a>
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="trust-item">
+    <div class="trust-num">10+</div>
+    <div class="trust-label">Yrs Experience</div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-num">5 ★</div>
+    <div class="trust-label">Rated</div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-num">100%</div>
+    <div class="trust-label">Insured</div>
+  </div>
+</div>
+
+<section class="identity">
+  <div class="section-eyebrow">Who We Are</div>
+  <h2 class="identity-title">Angeles Home<br><em>Services.</em></h2>
+  <p class="identity-body">
+    We provide the calm, clean, and professional technical support your home deserves. From high-end furniture assembly to precision TV mounting, we ensure every detail is perfect before we leave.
+  </p>
+
+  <div class="qualities">
+    <div class="quality-row">
+      <div class="quality-dot" aria-hidden="true"></div>
+      <div>
+        <div class="quality-text">Calm & Professional</div>
+        <div class="quality-sub">Respectful of your time and your space</div>
+      </div>
+    </div>
+    <div class="quality-row">
+      <div class="quality-dot" aria-hidden="true"></div>
+      <div>
+        <div class="quality-text">Clear Communication</div>
+        <div class="quality-sub">No surprises — you're updated throughout the job</div>
+      </div>
+    </div>
+    <div class="quality-row">
+      <div class="quality-dot" aria-hidden="true"></div>
+      <div>
+        <div class="quality-text">Built to Last</div>
+        <div class="quality-sub">Precision work that stands the test of time</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="section-eyebrow">Services</div>
+  <div class="services-grid" id="svc-grid">
+    <button type="button" class="svc-card" data-svc="Furniture Assembly" onclick="handleSvcClick(this)">
+      <div class="svc-check" aria-hidden="true">✓</div>
+      <span class="svc-icon" role="img" aria-label="Chair">🪑</span>
+      <div class="svc-name">Furniture Assembly</div>
+      <div class="svc-desc">Expert assembly for all premium brands</div>
+    </button>
+    <button type="button" class="svc-card" data-svc="TV Mounting" onclick="handleSvcClick(this)">
+      <div class="svc-check" aria-hidden="true">✓</div>
+      <span class="svc-icon" role="img" aria-label="Television">📺</span>
+      <div class="svc-name">TV Mounting</div>
+      <div class="svc-desc">Secure mounting with cable concealment</div>
+    </button>
+    <button type="button" class="svc-card" data-svc="Gazebo Installation" onclick="handleSvcClick(this)">
+      <div class="svc-check" aria-hidden="true">✓</div>
+      <span class="svc-icon" role="img" aria-label="Gazebo">⛺</span>
+      <div class="svc-name">Gazebo Install</div>
+      <div class="svc-desc">Full builds and structural anchoring</div>
+    </button>
+    <button type="button" class="svc-card" data-svc="Handyman / Repairs" onclick="handleSvcClick(this)">
+      <div class="svc-check" aria-hidden="true">✓</div>
+      <span class="svc-icon" role="img" aria-label="Wrench">🔧</span>
+      <div class="svc-name">Handyman</div>
+      <div class="svc-desc">Repairs, hanging, and home maintenance</div>
+    </button>
+  </div>
+</section>
+
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item">Furniture Assembly</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">TV Mounting</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">Gazebo Installation</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">Serving Westchester & NYC</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">Fully Insured</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">Premium Craftsmanship</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">Furniture Assembly</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">TV Mounting</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">Gazebo Installation</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">Serving Westchester & NYC</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">Fully Insured</span>
+    <span class="marquee-item marquee-sep">◆</span>
+    <span class="marquee-item">Premium Craftsmanship</span>
+    <span class="marquee-item marquee-sep">◆</span>
+  </div>
+</div>
+
+<section class="booking" id="book">
+  <div class="section-eyebrow">Book a Service</div>
+  <h2 class="booking-title">Request a<br><em>Visit.</em></h2>
+  <p class="booking-sub">Fill out the form below and we'll reach out to finalize your booking.</p>
+
+  <form id="booking-form" action="https://formspree.io/f/xgoboeea" method="POST">
+    <div class="form-group">
+      <label class="form-label" for="svc-select">Service Needed</label>
+      <select class="form-input" name="service" id="svc-select" required>
+        <option value="" disabled selected>Select a service...</option>
+        <option value="Furniture Assembly">Furniture Assembly</option>
+        <option value="TV Mounting">TV Mounting</option>
+        <option value="Gazebo Installation">Gazebo Installation</option>
+        <option value="Handyman / Repairs">Handyman / Repairs</option>
+        <option value="Multiple Services">Multiple Services</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="form-name">Full Name</label>
+      <input type="text" id="form-name" name="name" class="form-input" placeholder="Your name" required>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="form-phone">Phone Number</label>
+      <input type="tel" id="form-phone" name="phone" class="form-input" placeholder="(914) 000-0000" required>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label class="form-label" for="pref-date">Preferred Date</label>
+        <input type="date" id="pref-date" name="date" class="form-input" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="form-time">Time Window</label>
+        <select id="form-time" class="form-input" name="time_window" required>
+          <option value="" disabled selected>Pick a window</option>
+          <option>Morning (8am – 12pm)</option>
+          <option>Afternoon (12pm – 4pm)</option>
+          <option>Evening (4pm – 7pm)</option>
+        </select>
+      </div>
+    </div>
+
+    <button type="submit" class="btn-submit" id="submit-btn">Request Booking</button>
+    <div id="form-status" class="form-error" aria-live="polite"></div>
+  </form>
+</section>
+
+<section class="promise">
+  <p class="promise-label">Our Standard</p>
+  <p class="promise-quote">
+    "We don't just finish the job —<br>we make sure <span>you're at peace</span> with every detail."
+  </p>
+  <p class="promise-attr">Angeles Home Services</p>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">AHS</div>
+      <div class="footer-tagline">Angeles Home Services · Westchester & NYC</div>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/thatoneagent_" target="_blank" rel="noopener" class="footer-link">📸 Instagram</a>
+      <a href="tel:+19140000000" class="footer-link">📞 Call Us</a>
+      <a href="sms:+19140000000" class="footer-link">💬 Text Us</a>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 Angeles Home Services · Fully Insured · Serving Westchester County & NYC</p>
+</footer>
+
+<div class="success-overlay" id="success-screen" role="dialog" aria-modal="true" aria-labelledby="success-title">
+  <div class="success-dove" aria-hidden="true">🕊️</div>
+  <h2 class="success-title" id="success-title">Request<br><em>Received.</em></h2>
+  <p class="success-body">
+    Thank you. Your request has been received. We will reach out shortly to confirm the details.
+  </p>
+  <button type="button" class="btn-primary" id="close-success" style="max-width:240px">
+    ← Back to Home
+  </button>
+</div>
+
+<script>
+  const dateInput = document.getElementById('pref-date');
+  if (dateInput) {
+    dateInput.min = new Date().toISOString().split('T')[0];
+  }
+
+  function handleSvcClick(btn) {
+    btn.classList.toggle('active');
+    syncServiceSelect();
+  }
+
+  function syncServiceSelect() {
+    const activeCards = document.querySelectorAll('.svc-card.active');
+    const select = document.getElementById('svc-select');
+    
+    if (activeCards.length === 0) {
+      select.value = "";
+    } else if (activeCards.length === 1) {
+      select.value = activeCards[0].dataset.svc;
+    } else {
+      select.value = "Multiple Services";
+    }
+  }
+
+  const form = document.getElementById('booking-form');
+  const submitBtn = document.getElementById('submit-btn');
+  const statusMsg = document.getElementById('form-status');
+  const successOverlay = document.getElementById('success-screen');
+  const closeSuccessBtn = document.getElementById('close-success');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+    statusMsg.style.display = 'none';
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (response.ok) {
+        form.reset();
+        document.querySelectorAll('.svc-card').forEach(c => c.classList.remove('active'));
+        showSuccess();
+      } else {
+        const data = await response.json();
+        showError(data.errors ? data.errors.map(err => err.message).join(", ") : "Submission failed. Please try again or contact us directly.");
+      }
+    } catch (err) {
+      showError("Connection error. Please check your network and try again.");
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Request Booking';
+    }
+  });
+
+  function showSuccess() {
+    successOverlay.classList.add('show');
+    closeSuccessBtn.focus();
+    document.body.style.overflow = 'hidden';
+  }
+
+  function hideSuccess() {
+    successOverlay.classList.remove('show');
+    document.body.style.overflow = '';
+    submitBtn.focus();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function showError(msg) {
+    statusMsg.textContent = msg;
+    statusMsg.style.display = 'block';
+  }
+
+  closeSuccessBtn.addEventListener('click', hideSuccess);
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && successOverlay.classList.contains('show')) {
+      hideSuccess();
+    }
+  });
+</script>
+</body>
+</html>
